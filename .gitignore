@@ -11,6 +11,9 @@ node_modules
 dist
 dist-ssr
 *.local
+.gradle/
+**/build/
+local.properties
 
 # Editor directories and files
 .vscode/*
